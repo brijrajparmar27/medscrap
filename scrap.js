@@ -7,6 +7,7 @@ const OUTPUT_FILE = 'drugs_data.json';
 const SAVE_INTERVAL = 50;
 const DELAY_MS = 200;
 const MAX_RETRIES = 10; // Pause after this many consecutive failures
+const START_FROM = 'bata'; // set '' to start from beginning
 
 // Headers
 const HEADERS = {
@@ -145,13 +146,18 @@ async function fetchWithRetry(query, attempt = 1) {
   }
 
   let requestCount = 0;
-
-  // We scan the generator to find where we left off based on logic if needed,
-  // but since we save 'allDrugs', the "Seen IDs" check handles deduplication automatically.
-  // If you want to skip queries entirely for speed on restart, we'd need to save the "last_query" string.
-  // For now, re-running queries (fast) but not adding data (deduplication) is safer.
+  let started = !START_FROM;
 
   for await (const query of sequenceGenerator()) {
+    if (!started) {
+      if (query === START_FROM) {
+        started = true;
+        console.log(`\n[Resume] Starting from "${START_FROM}"`);
+      } else {
+        continue;
+      }
+    }
+
     const drugs = await fetchWithRetry(query);
 
     let newCount = 0;

@@ -1,5 +1,5 @@
 {
-  "total": 139709,
+  "total": 139816,
   "drugs": [
     {
       "id": "b-932393777",
@@ -3497575,6 +3497575,2642 @@
     {
       "id": "locale-6dfdd290bf3a",
       "name": "bawx",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-37f5c0eef7e4",
+      "name": "bawy",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-0654a6adcee4",
+      "name": "bawz",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-4487142107",
+      "name": "Baxativ 5mg Suppository",
+      "manufacturer_name": "Elder Pharmaceuticals Ltd",
+      "product_type": "Suppository",
+      "product_sku": "5 suppositories in 1 packet",
+      "generic_name": "Bisacodyl (5mg)",
+      "generic_id": "g-618740418",
+      "dosage": {
+        "dosage_form": "suppository",
+        "df_id": "df-9327400881"
+      },
+      "action_class": {},
+      "common_name": "Baxativ 5mg Suppository",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5584756680",
+      "name": "Baxalta 20% Injection",
+      "manufacturer_name": "baxter india pvt ltd",
+      "product_type": "Injection",
+      "product_sku": "100 ml in 1 vial",
+      "generic_name": "Albumin (20%)",
+      "generic_id": "g-6500315439",
+      "dosage": {
+        "dosage_form": "injection",
+        "df_id": "df-7435419319"
+      },
+      "action_class": {},
+      "common_name": "Baxalta 20% Injection",
+      "soa": true,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-d0ac61013c00",
+      "name": "baxb",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-9170548458",
+      "name": "Baxcort 6Mg Tablet",
+      "manufacturer_name": "Bayberry Pharmaceuticals Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Deflazacort (6mg)",
+      "generic_id": "g-7662317861",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxcort 6Mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-9385905918",
+      "name": "Baxcort 40mg Injection",
+      "manufacturer_name": "Baxy Pharmaceuticals",
+      "product_type": "Injection",
+      "product_sku": "1 ml in 1 vial",
+      "generic_name": "Triamcinolone Acetonide (40mg)",
+      "generic_id": "g-4109146585",
+      "dosage": {
+        "dosage_form": "injection",
+        "df_id": "df-7435419319"
+      },
+      "action_class": {},
+      "common_name": "Baxcort 40mg Injection",
+      "soa": true,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-791895861",
+      "name": "Baxcom D 30mg/40mg Capsule SR",
+      "manufacturer_name": "Baxton Pharmacia",
+      "product_type": "Capsule Sr",
+      "product_sku": "10 capsule sr in 1 strip",
+      "generic_name": "Domperidone (30mg) + Esomeprazole (40mg)",
+      "generic_id": "g-2228373131",
+      "dosage": {
+        "dosage_form": "capsule sr",
+        "df_id": "df-1673204773"
+      },
+      "action_class": {},
+      "common_name": "Baxcom D 30mg/40mg Capsule SR",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-d868b5bf988a",
+      "name": "baxd",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-6324152539",
+      "name": "Boxer Eye/Ear Drops",
+      "manufacturer_name": "Shrinivas Gujarat Laboratories Pvt Ltd",
+      "product_type": "Eye/Ear Drops",
+      "product_sku": "10 ml in 1 packet",
+      "generic_name": "Ofloxacin (0.3% w/v)",
+      "generic_id": "g-6315369321",
+      "dosage": {
+        "dosage_form": "eye/ear drops",
+        "df_id": "df-1974770544"
+      },
+      "action_class": {},
+      "common_name": "Boxer Eye/Ear Drops",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-c6e0aacba15c",
+      "name": "baxe",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-7805549220",
+      "name": "Baxflam PG 200mg/75mg Tablet",
+      "manufacturer_name": "Florem Pharmaceuticals",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Aceclofenac (200mg) + Pregabalin (75mg)",
+      "generic_id": "g-3271720813",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxflam PG 200mg/75mg Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3276559025",
+      "name": "Baxosin 8mg Tablet",
+      "manufacturer_name": "Baxton Pharmacia",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Silodosin (8mg)",
+      "generic_id": "g-9206977408",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxosin 8mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-4ab65afbfb28",
+      "name": "baxh",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-8731041636",
+      "name": "Baxi-Cef 200 LB Tablet",
+      "manufacturer_name": "Baxy Pharmaceuticals",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Cefixime (200mg) + Lactobacillus (60Million spores)",
+      "generic_id": "g-5957119487",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxi-Cef 200 LB Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-6521993209",
+      "name": "Baxin 125 mg/125 mg Syrup",
+      "manufacturer_name": "Hetero Drugs Ltd",
+      "product_type": "Syrup",
+      "product_sku": "30 ml in 1 bottle",
+      "generic_name": "Ampicillin (125mg) + Cloxacillin (125mg)",
+      "generic_id": "g-753493632",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Baxin 125 mg/125 mg Syrup",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1005455643",
+      "name": "Baxin 125 mg/125 mg Injection",
+      "manufacturer_name": "Hetero Drugs Ltd",
+      "product_type": "Injection",
+      "product_sku": "1 injection in 1 vial",
+      "generic_name": "Ampicillin (125mg) + Cloxacillin (125mg)",
+      "generic_id": "g-753493632",
+      "dosage": {
+        "dosage_form": "injection",
+        "df_id": "df-7435419319"
+      },
+      "action_class": {},
+      "common_name": "Baxin 125 mg/125 mg Injection",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3033782070",
+      "name": "Baxin 250 Mg/250 Mg Injection",
+      "manufacturer_name": "Hetero Drugs Ltd",
+      "product_type": "Injection",
+      "product_sku": "1 injection in 1 vial",
+      "generic_name": "Ampicillin (250mg) + Cloxacillin (250mg)",
+      "generic_id": "g-753493632",
+      "dosage": {
+        "dosage_form": "injection",
+        "df_id": "df-7435419319"
+      },
+      "action_class": {},
+      "common_name": "Baxin 250 Mg/250 Mg Injection",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1044150696",
+      "name": "Baxib 250mg Tablet",
+      "manufacturer_name": "Robins Remedies Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Ciprofloxacin (250mg)",
+      "generic_id": "g-6569562559",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxib 250mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5066694148",
+      "name": "Baxim-LB 100 Tablet",
+      "manufacturer_name": "Total Healthcare",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Cefixime (100mg)",
+      "generic_id": "g-4000199898",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxim-LB 100 Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1313938509",
+      "name": "Baxin LB 250mg/250mg/60Million cells Capsule",
+      "manufacturer_name": "Hetero Drugs Ltd",
+      "product_type": "Capsule",
+      "product_sku": "10 capsules in 1 strip",
+      "generic_name": "Ampicillin (250mg) + Cloxacillin (250mg) + Lactobacillus (60Million cells)",
+      "generic_id": "g-1313611567",
+      "dosage": {
+        "dosage_form": "capsule",
+        "df_id": "df-9555626637"
+      },
+      "action_class": {},
+      "common_name": "Baxin LB 250mg/250mg/60Million cells Capsule",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-7903809529",
+      "name": "Baxidep 25mg Tablet CR",
+      "manufacturer_name": "Biomax Laboratories",
+      "product_type": "Tablet Cr",
+      "product_sku": "10 tablet cr in 1 strip",
+      "generic_name": "Paroxetine (25mg)",
+      "generic_id": "g-7528048469",
+      "dosage": {
+        "dosage_form": "tablet cr",
+        "df_id": "df-5771495792"
+      },
+      "action_class": {},
+      "common_name": "Baxidep 25mg Tablet CR",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-c38fe2796fcd",
+      "name": "baxj",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-d58320c7d384",
+      "name": "baxk",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-0f2799be4a8b",
+      "name": "baxl",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5399865965",
+      "name": "Baxmether 80mg/480mg Tablet",
+      "manufacturer_name": "Baxton Pharmacia",
+      "product_type": "Tablet",
+      "product_sku": "6 tablets in 1 strip",
+      "generic_name": "Arteether (80mg) + Lumefantrine (480mg)",
+      "generic_id": "g-7979979388",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxmether 80mg/480mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5790033954",
+      "name": "Baxmont FX Tablet",
+      "manufacturer_name": "baxium healthcare",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Montelukast (10mg) + Fexofenadine (120mg)",
+      "generic_id": "g-5877891078",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxmont FX Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-095b3ccbfe68",
+      "name": "baxn",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-6154840220",
+      "name": "Of Baxo OZ 200mg/500mg Tablet",
+      "manufacturer_name": "Joseph Lister Pharmaceuticals (P) Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Ofloxacin (200mg) + Ornidazole (500mg)",
+      "generic_id": "g-4568838276",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Of Baxo OZ 200mg/500mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-149249110",
+      "name": "Baxone 1000mg Injection",
+      "manufacturer_name": "Bacchus Pharma",
+      "product_type": "Injection",
+      "product_sku": "1 injection in 1 vial",
+      "generic_name": "Ceftriaxone (1000mg)",
+      "generic_id": "g-1125816398",
+      "dosage": {
+        "dosage_form": "injection",
+        "df_id": "df-7435419319"
+      },
+      "action_class": {},
+      "common_name": "Baxone 1000mg Injection",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-7328354893",
+      "name": "Baxolin 200mg Infusion",
+      "manufacturer_name": "Premedium Pharmaceuticals Pvt Ltd",
+      "product_type": "Infusion",
+      "product_sku": "100 ml in 1 bottle",
+      "generic_name": "Ofloxacin (200mg)",
+      "generic_id": "g-6315369321",
+      "dosage": {
+        "dosage_form": "infusion",
+        "df_id": "df-374189216"
+      },
+      "action_class": {},
+      "common_name": "Baxolin 200mg Infusion",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-9957101001",
+      "name": "Baxofin 200mg Tablet",
+      "manufacturer_name": "SBS Life Sciences Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Ofloxacin (200mg)",
+      "generic_id": "g-6315369321",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxofin 200mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-987349700",
+      "name": "Baxofen Tablet",
+      "manufacturer_name": "Zaiva Lifesciences",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Baclofen (10mg)",
+      "generic_id": "g-3995906114",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxofen Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1994215050",
+      "name": "Baxodap 5 Tablet",
+      "manufacturer_name": "baxova labs (p) ltd",
+      "product_type": "Tablet",
+      "product_sku": "14 tablets in 1 strip",
+      "generic_name": "Dapagliflozin (5mg)",
+      "generic_id": "g-8259705206",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxodap 5 Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1955176992",
+      "name": "Baxof A Syrup",
+      "manufacturer_name": "baxton pharmacia",
+      "product_type": "Syrup",
+      "product_sku": "100 ml in 1 bottle",
+      "generic_name": "Terbutaline (1.25mg/5ml) + Ambroxol (15mg/5ml) + Guaifenesin (50mg/5ml) + Flavoured Mentholated base (0.5mg/5ml)",
+      "generic_id": "g-475179255",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Baxof A Syrup",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-4725702792",
+      "name": "Baxof T Syrup",
+      "manufacturer_name": "baxton pharmacia",
+      "product_type": "Syrup",
+      "product_sku": "100 ml in 1 bottle",
+      "generic_name": "Bromhexine (2mg/5ml) + Guaifenesin (50mg/5ml) + Menthol (0.5mg/5ml) + Terbutaline (1.25mg/5ml)",
+      "generic_id": "g-5464508038",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Baxof T Syrup",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-398399629",
+      "name": "Baxol LS Syrup",
+      "manufacturer_name": "s.bee life sciences",
+      "product_type": "Bottle",
+      "product_sku": "60 ml in 1 bottle",
+      "generic_name": "Ambroxol (30mg/5ml) + Levosalbutamol (1mg/5ml) + Guaifenesin (50mg/5ml)",
+      "generic_id": "g-5014746012",
+      "dosage": {
+        "dosage_form": "bottle",
+        "df_id": "df-9712763045"
+      },
+      "action_class": {},
+      "common_name": "Baxol LS Syrup",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1779353453",
+      "name": "Baxof T Sugar Free  Syrup",
+      "manufacturer_name": "baxton pharmacia",
+      "product_type": "Syrup",
+      "product_sku": "100 ml in 1 bottle",
+      "generic_name": "Bromhexine (2mg/5ml) + Guaifenesin (50mg/5ml) + Menthol (0.5mg/5ml) + Terbutaline (1.25mg/5ml)",
+      "generic_id": "g-924181552",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Baxof T Sugar Free  Syrup",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1069883292",
+      "name": "Baxocof L Syrup",
+      "manufacturer_name": "winbaxy laboratory",
+      "product_type": "Syrup",
+      "product_sku": "100 ml in 1 bottle",
+      "generic_name": "Levosalbutamol (1mg) + Ambroxol (30mg) + Guaifenesin (50mg)",
+      "generic_id": "g-8183870588",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Baxocof L Syrup",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-8787400380",
+      "name": "Baxocof DX Syrup",
+      "manufacturer_name": "winbaxy laboratory",
+      "product_type": "Syrup",
+      "product_sku": "100 ml in 1 bottle",
+      "generic_name": "Phenylephrine (5mg) + Chlorpheniramine Maleate (2mg) + Dextromethorphan Hydrobromide (15mg)",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Baxocof DX Syrup",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3130548417",
+      "name": "Baxomet G 40mg/500mg Tablet",
+      "manufacturer_name": "biomax biotechnics pvt ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Gliclazide (40mg) + Metformin (500mg)",
+      "generic_id": "g-4855461261",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxomet G 40mg/500mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-8341136081",
+      "name": "Baxofin OZ 200mg/500mg Tablet",
+      "manufacturer_name": "SBS Life Sciences Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Ofloxacin (200mg) + Ornidazole (500mg)",
+      "generic_id": "g-4568838276",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxofin OZ 200mg/500mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3422196488",
+      "name": "Baxpride-25 Tablet",
+      "manufacturer_name": "baxium healthcare",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Levosulpiride (25mg)",
+      "generic_id": "g-8874683378",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxpride-25 Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3941792307",
+      "name": "Baxpride-OD 75 mg Tablet",
+      "manufacturer_name": "baxium healthcare",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Levosulpiride (75mg)",
+      "generic_id": "g-8874683378",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxpride-OD 75 mg Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-3e36a79c3b11",
+      "name": "baxq",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-2430723739",
+      "name": "Baxril D Tablet",
+      "manufacturer_name": "baxton pharmacia",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Trypsin (48mg) + Bromelain (90mg) + Rutoside (100mg) + Diclofenac (50mg)",
+      "generic_id": "g-1855270866",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxril D Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-756943249",
+      "name": "Baxspas 20mg/500mg Tablet",
+      "manufacturer_name": "Baxil Pharma Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Dicyclomine (20mg) + Paracetamol (500mg)",
+      "generic_id": "g-2397915742",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxspas 20mg/500mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5783799618",
+      "name": "Baxtor 20mg Tablet",
+      "manufacturer_name": "baxium healthcare",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Torasemide (20mg)",
+      "generic_id": "g-7307130996",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxtor 20mg Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-263164841",
+      "name": "Baxtovir Tablet",
+      "manufacturer_name": "biomax biotechnics pvt ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Favipiravir (400mg)",
+      "generic_id": "g-8808586347",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxtovir Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5372926481",
+      "name": "Baxter Water for Injection",
+      "manufacturer_name": "baxter india pvt ltd",
+      "product_type": "Injection",
+      "product_sku": "1 ampoule of 6 ml Injection",
+      "generic_name": "Sodium Chloride (NA)",
+      "generic_id": "g-5802532270",
+      "dosage": {
+        "dosage_form": "injection",
+        "df_id": "df-7435419319"
+      },
+      "action_class": {},
+      "common_name": "Baxter Water for Injection",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-6268458784",
+      "name": "Baxtel 40 Tablet",
+      "manufacturer_name": "Shashvat Healthcare",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Telmisartan (40mg)",
+      "generic_id": "g-3303065746",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxtel 40 Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-911287749",
+      "name": "Baxtel 40AM Tablet",
+      "manufacturer_name": "Shashvat Healthcare",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Telmisartan (40mg) + Amlodipine (5mg)",
+      "generic_id": "g-8009750021",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxtel 40AM Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5919415248",
+      "name": "Baxtel 40H Tablet",
+      "manufacturer_name": "Shashvat Healthcare",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Telmisartan (40mg) + Hydrochlorothiazide (12.5mg)",
+      "generic_id": "g-5932957896",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxtel 40H Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1089132398",
+      "name": "Baxter Capd Peritoneal Dialysis Solution I.P With 1.5% Dextrose",
+      "manufacturer_name": "baxter india pvt ltd",
+      "product_type": "Solution",
+      "product_sku": "Not Available",
+      "generic_name": "Dextrose (1.5%)",
+      "generic_id": "g-5527835302",
+      "dosage": {
+        "dosage_form": "solution",
+        "df_id": "df-1451863148"
+      },
+      "action_class": {},
+      "common_name": "Baxter Capd Peritoneal Dialysis Solution I.P With 1.5% Dextrose",
+      "soa": true,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-6121361f49f8",
+      "name": "baxu",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-fdcaada47fa1",
+      "name": "baxv",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-050551ea79e7",
+      "name": "baxw",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-e2ec3084f2f9",
+      "name": "baxx",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-184552293",
+      "name": "Baxycef 200mg Tablet",
+      "manufacturer_name": "medbaxy healthcare pvt ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Cefpodoxime Proxetil (200mg)",
+      "generic_id": "g-5877169758",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxycef 200mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-8542132957",
+      "name": "Baxyzol-DSR Capsule",
+      "manufacturer_name": "Medbaxy Healthcare Pvt Ltd",
+      "product_type": "Capsule Sr",
+      "product_sku": "10 capsule sr in 1 strip",
+      "generic_name": "Domperidone (30mg) + Pantoprazole (40mg)",
+      "generic_id": "g-8913116649",
+      "dosage": {
+        "dosage_form": "capsule sr",
+        "df_id": "df-1673204773"
+      },
+      "action_class": {},
+      "common_name": "Baxyzol-DSR Capsule",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-4988858757",
+      "name": "Baxycef 100mg Dry Syrup",
+      "manufacturer_name": "medbaxy healthcare pvt ltd",
+      "product_type": "Dry syrup",
+      "product_sku": "30 ml in 1 bottle",
+      "generic_name": "Cefpodoxime Proxetil (100mg/5ml)",
+      "dosage": {
+        "dosage_form": "dry syrup",
+        "df_id": "df-6633941317"
+      },
+      "action_class": {},
+      "common_name": "Baxycef 100mg Dry Syrup",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-7963388061",
+      "name": "Baxymol-Forte Tablet",
+      "manufacturer_name": "Baxy Pharmaceuticals",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Paracetamol (650mg) + Prochlorperazine (5mg)",
+      "generic_id": "g-8821532587",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxymol-Forte Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5811052213",
+      "name": "Baxymol-MF Oral Suspension",
+      "manufacturer_name": "Baxy Pharmaceuticals",
+      "product_type": "Oral suspension",
+      "product_sku": "60 ml in 1 bottle",
+      "generic_name": "Mefenamic Acid (100mg) + Paracetamol (250mg)",
+      "generic_id": "g-3417557122",
+      "dosage": {
+        "dosage_form": "oral suspension",
+        "df_id": "df-6712141710"
+      },
+      "action_class": {},
+      "common_name": "Baxymol-MF Oral Suspension",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-2572293332",
+      "name": "Baxylevo M Syrup",
+      "manufacturer_name": "Zanoazi Life Sciences",
+      "product_type": "Bottle",
+      "product_sku": "60 ml in 1 bottle",
+      "generic_name": "Levocetirizine (2.5mg) + Montelukast (4mg)",
+      "generic_id": "g-5546177248",
+      "dosage": {
+        "dosage_form": "bottle",
+        "df_id": "df-9712763045"
+      },
+      "action_class": {},
+      "common_name": "Baxylevo M Syrup",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-9849408016",
+      "name": "Baxylide-D Tablet",
+      "manufacturer_name": "Baxy Pharmaceuticals",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Aceclofenac (100mg) + Diacerein (50mg)",
+      "generic_id": "g-722162706",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baxylide-D Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-6647884828",
+      "name": "Baxylevo M 5mg/10mg Tablet",
+      "manufacturer_name": "Zanoazi Life Sciences",
+      "product_type": "Strip",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Levocetirizine (5mg) + Montelukast (10mg)",
+      "generic_id": "g-5546177248",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "common_name": "Baxylevo M 5mg/10mg Tablet",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-9867309380",
+      "name": "Baxyzol-O Oral Suspension Sugar Free",
+      "manufacturer_name": "Medbaxy Healthcare Pvt Ltd",
+      "product_type": "Oral Suspension",
+      "product_sku": "200 ml in 1 bottle",
+      "generic_name": "Aluminium Hydroxide (250mg/5ml) + Milk Of Magnesia (250mg/5ml) + Simethicone (50mg/5ml) + Oxetacaine (10mg/5ml)",
+      "generic_id": "g-6635987314",
+      "dosage": {
+        "dosage_form": "oral suspension",
+        "df_id": "df-6712141710"
+      },
+      "action_class": {},
+      "common_name": "Baxyzol-O Oral Suspension Sugar Free",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3190273345",
+      "name": "Baxzil Cream",
+      "manufacturer_name": "glasier wellness inc",
+      "product_type": "Cream",
+      "product_sku": "50 gm in 1 tube",
+      "generic_name": "Bifonazole  (30gm)",
+      "generic_id": "g-6235218929",
+      "dosage": {
+        "dosage_form": "cream",
+        "df_id": "df-3472438845"
+      },
+      "action_class": {},
+      "common_name": "Baxzil Cream",
+      "soa": true,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-2108936112",
+      "name": "Baxzyme Syrup",
+      "category": "fmcg",
+      "product_type": "Syrup",
+      "product_sku": "200 ml in 1 bottle",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Baxzyme Syrup",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-2111900984",
+      "name": "Baybay Tablet",
+      "manufacturer_name": "shree raj pharmaceuticals",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Aceclofenac (100mg) + Paracetamol (500mg)",
+      "generic_id": "g-6168964504",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baybay Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-9629076890",
+      "name": "Bayberry's Natual Honey",
+      "category": "fmcg",
+      "manufacturer_name": "Bayberry Naturals",
+      "product_type": "Kg paste",
+      "product_sku": "1 kg paste in 1 jar",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "common_name": "Bayberry's Natual Honey",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-2879154376",
+      "name": "Bayberry's Piles Care Capsule",
+      "category": "fmcg",
+      "manufacturer_name": "Bayberry Naturals",
+      "product_type": "Capsule",
+      "product_sku": "30 capsules in 1 box",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "capsule",
+        "df_id": "df-9555626637"
+      },
+      "action_class": {},
+      "common_name": "Bayberry's Piles Care Capsule",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3756166919",
+      "name": "Bayberry's Spirulina Capsule",
+      "category": "fmcg",
+      "manufacturer_name": "Bayberry Naturals",
+      "product_type": "Capsule",
+      "product_sku": "60 capsules in 1 bottle",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "capsule",
+        "df_id": "df-9555626637"
+      },
+      "action_class": {},
+      "common_name": "Bayberry's Spirulina Capsule",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-521680622",
+      "name": "Bayberry's Wheat Grass Powder",
+      "category": "fmcg",
+      "product_type": "Powder",
+      "product_sku": "200 gm in 1 jar",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "powder",
+        "df_id": "df-9603977956"
+      },
+      "action_class": {},
+      "common_name": "Bayberry's Wheat Grass Powder",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-2734545180",
+      "name": "Baycip 750mg Tablet",
+      "manufacturer_name": "Bayer Pharmaceuticals Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Ciprofloxacin (750mg)",
+      "generic_id": "g-6569562559",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baycip 750mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-869058389",
+      "name": "Baycip 250mg Tablet",
+      "manufacturer_name": "Bayer Pharmaceuticals Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Ciprofloxacin (250mg)",
+      "generic_id": "g-6569562559",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baycip 250mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-8519902702",
+      "name": "Baycip 100mg Tablet",
+      "manufacturer_name": "bayer zydus pharma pvt ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Ciprofloxacin (100mg)",
+      "generic_id": "g-6569562559",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baycip 100mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-6795290856",
+      "name": "Baycort Cream",
+      "manufacturer_name": "Bayer Pharmaceuticals Pvt Ltd",
+      "product_type": "Cream",
+      "product_sku": "10 gm in 1 tube",
+      "generic_name": "Beclometasone (2% w/w)",
+      "generic_id": "g-7149873779",
+      "dosage": {
+        "dosage_form": "cream",
+        "df_id": "df-3472438845"
+      },
+      "action_class": {},
+      "common_name": "Baycort Cream",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-1689968758",
+      "name": "Baycob Plus Injection",
+      "manufacturer_name": "Bayberry Pharmaceuticals Pvt Ltd",
+      "product_type": "Injection",
+      "product_sku": "1 injection in 1 box",
+      "generic_name": "Methylcobalamin (1000mcg) + Vitamin B6 (Pyridoxine) (100mg) + Niacinamide (100mg)",
+      "generic_id": "g-2534762052",
+      "dosage": {
+        "dosage_form": "injection",
+        "df_id": "df-7435419319"
+      },
+      "action_class": {},
+      "common_name": "Baycob Plus Injection",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-b193286f62e4",
+      "name": "bayd",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5236530354",
+      "name": "Bayers Tonic Syrup",
+      "manufacturer_name": "bayer pharmaceuticals pvt ltd",
+      "product_type": "Syrup",
+      "product_sku": "250 ml in 1 bottle",
+      "generic_name": "Yeast(46.39 Mg) + Liver Extract(4.0 Mg)",
+      "generic_id": "g-1061272396",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Bayers Tonic Syrup",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-8768150990",
+      "name": "Bayer Bayer's Tonic",
+      "category": "fmcg",
+      "manufacturer_name": "Bayer Pharmaceuticals Pvt Ltd",
+      "product_type": "Syrup",
+      "product_sku": "bottle of 250 ml Syrup",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "syrup",
+        "df_id": "df-4608470948"
+      },
+      "action_class": {},
+      "common_name": "Bayer Bayer's Tonic",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3669076323",
+      "name": "Bayer Combo Pack of Supradyn Daily Multivitamin 15 Tablet & Saridon 10 Tablet",
+      "category": "fmcg",
+      "product_type": "Strip",
+      "product_sku": "2 strips in 1 combo pack",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "common_name": "Bayer Combo Pack of Supradyn Daily Multivitamin 15 Tablet & Saridon 10 Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-8043956461",
+      "name": "Bayer Combo Pack of Supradyn Daily Multivitamin 15 Tablet & Saridon Advance 10 Tablet",
+      "category": "fmcg",
+      "product_type": "Strip",
+      "product_sku": "2 strips in 1 combo pack",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "common_name": "Bayer Combo Pack of Supradyn Daily Multivitamin 15 Tablet & Saridon Advance 10 Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-a75ba65c7225",
+      "name": "bayf",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3826592314",
+      "name": "Baygest SR 200mg Tablet",
+      "manufacturer_name": "Baylor Pharmaceutical Pvt Ltd",
+      "product_type": "Tablet Sr",
+      "product_sku": "10 tablet sr in 1 strip",
+      "generic_name": "Progesterone (200mg)",
+      "generic_id": "g-5051063581",
+      "dosage": {
+        "dosage_form": "tablet sr",
+        "df_id": "df-5771496288"
+      },
+      "action_class": {},
+      "common_name": "Baygest SR 200mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-4b13af0de024",
+      "name": "bayh",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-5a3dd68522f2",
+      "name": "bayi",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-97dab049cc9e",
+      "name": "bayj",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-2a6785422515",
+      "name": "bayk",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5123361612",
+      "name": "Baylefer-XT Tablet",
+      "category": "fmcg",
+      "manufacturer_name": "bayle's pharmaceutical private limited",
+      "product_type": "Tablet",
+      "product_sku": "10 Tablet in 1 Box",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baylefer-XT Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3965734834",
+      "name": "Baymol 200 Sr Tablet Sr",
+      "manufacturer_name": "Bayberry Pharmaceuticals Pvt Ltd",
+      "product_type": "Tablet Sr",
+      "product_sku": "10 tablet sr in 1 strip",
+      "generic_name": "Aceclofenac (200mg)",
+      "generic_id": "g-4379255892",
+      "dosage": {
+        "dosage_form": "tablet sr",
+        "df_id": "df-5771496288"
+      },
+      "action_class": {},
+      "common_name": "Baymol 200 Sr Tablet Sr",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-dfa8df9b0900",
+      "name": "bayn",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5144125753",
+      "name": "Bayovati Onion Hair Oil",
+      "category": "fmcg",
+      "product_type": "Oil",
+      "product_sku": "100 ml in 1 bottle",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "oil",
+        "df_id": "df-8608641828"
+      },
+      "action_class": {},
+      "common_name": "Bayovati Onion Hair Oil",
+      "soa": true,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "is_otc": true,
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-2aa5bbd0b849",
+      "name": "bayp",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-984d95dfdfd7",
+      "name": "bayq",
+      "generic_name": "",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "soa": false,
+      "hxng_mapped": "",
+      "hxng_status": "",
+      "mapping_status": {
+        "onemg_mapped": "",
+        "medpay_mapped": ""
+      },
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-4023672159",
+      "name": "Bayrocin 50mg Tablet",
+      "manufacturer_name": "pfizer ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Enrofloxacin  (50mg)",
+      "generic_id": "g-4616590253",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Bayrocin 50mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-2048133710",
+      "name": "Bayrocin 10 % Injection",
+      "manufacturer_name": "bayer pharmaceuticals pvt ltd",
+      "product_type": "Injection",
+      "product_sku": "100 ml in 1 vial",
+      "generic_name": "Enrofloxacin (10%)",
+      "generic_id": "g-4616590253",
+      "dosage": {
+        "dosage_form": "injection",
+        "df_id": "df-7435419319"
+      },
+      "action_class": {},
+      "common_name": "Bayrocin 10 % Injection",
+      "soa": true,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-426758328",
+      "name": "Bayrimore Oral Suspension",
+      "manufacturer_name": "Drugmed Pharma",
+      "product_type": "Bottle",
+      "product_sku": "60 ml in 1 bottle",
+      "generic_name": "Mefenamic Acid (50mg/5ml) + Paracetamol (125mg/5ml)",
+      "generic_id": "g-3417557122",
+      "dosage": {
+        "dosage_form": "bottle",
+        "df_id": "df-9712763045"
+      },
+      "action_class": {},
+      "common_name": "Bayrimore Oral Suspension",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-9886342889",
+      "name": "Bayros 5mg Tablet",
+      "manufacturer_name": "Baylor Pharmaceutical Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Rosuvastatin (5mg)",
+      "generic_id": "g-1322752498",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Bayros 5mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-5005170285",
+      "name": "Bayros 10mg Tablet",
+      "manufacturer_name": "Baylor Pharmaceutical Pvt Ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Rosuvastatin (10mg)",
+      "generic_id": "g-1322752498",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Bayros 10mg Tablet",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-3999615021",
+      "name": "Bayros Gold 10mg Capsule",
+      "manufacturer_name": "Baylor Pharmaceutical Pvt Ltd",
+      "product_type": "Capsule",
+      "product_sku": "10 capsules in 1 strip",
+      "generic_name": "Aspirin (75mg) + Rosuvastatin (10mg) + Clopidogrel (75mg)",
+      "generic_id": "g-4247754506",
+      "dosage": {
+        "dosage_form": "capsule",
+        "df_id": "df-9555626637"
+      },
+      "action_class": {},
+      "common_name": "Bayros Gold 10mg Capsule",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-2948225603",
+      "name": "Bayros Gold 75mg/20mg/75mg Capsule",
+      "manufacturer_name": "Baylor Pharmaceutical Pvt Ltd",
+      "product_type": "Capsule",
+      "product_sku": "10 capsules in 1 strip",
+      "generic_name": "Aspirin (75mg) + Rosuvastatin (20mg) + Clopidogrel (75mg)",
+      "generic_id": "g-4247754506",
+      "dosage": {
+        "dosage_form": "capsule",
+        "df_id": "df-9555626637"
+      },
+      "action_class": {},
+      "common_name": "Bayros Gold 75mg/20mg/75mg Capsule",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-552026099",
+      "name": "Baystat CV 75mg/20mg/75mg Capsule",
+      "manufacturer_name": "baylor pharmaceutical pvt ltd",
+      "product_type": "Strip",
+      "product_sku": "10 capsules in 1 strip",
+      "generic_name": "Aspirin (75mg) + Atorvastatin (20mg) + Clopidogrel (75mg)",
+      "generic_id": "g-6771336437",
+      "dosage": {
+        "dosage_form": "",
+        "df_id": ""
+      },
+      "action_class": {},
+      "common_name": "Baystat CV 75mg/20mg/75mg Capsule",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-4267437285",
+      "name": "Baystat-CV Capsule",
+      "manufacturer_name": "Baylor Pharmaceutical Pvt Ltd",
+      "product_type": "Capsule",
+      "product_sku": "10 capsules in 1 strip",
+      "generic_name": "Atorvastatin (10mg) + Clopidogrel (75mg)",
+      "generic_id": "g-2658563513",
+      "dosage": {
+        "dosage_form": "capsule",
+        "df_id": "df-9555626637"
+      },
+      "action_class": {},
+      "common_name": "Baystat-CV Capsule",
+      "soa": false,
+      "hxng_mapped": "yes",
+      "hxng_status": "available",
+      "mapping_status": {
+        "onemg_mapped": "yes",
+        "medpay_mapped": "yes"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "b-8941293455",
+      "name": "Baytril 50mg Tablets",
+      "manufacturer_name": "bayer pharmaceuticals pvt ltd",
+      "product_type": "Tablet",
+      "product_sku": "10 tablets in 1 strip",
+      "generic_name": "Enrofloxacin  (50mg)",
+      "generic_id": "g-4616590253",
+      "dosage": {
+        "dosage_form": "tablet",
+        "df_id": "df-2929601942"
+      },
+      "action_class": {},
+      "common_name": "Baytril 50mg Tablets",
+      "soa": false,
+      "hxng_mapped": "no",
+      "hxng_status": "not available",
+      "mapping_status": {
+        "onemg_mapped": "no",
+        "medpay_mapped": "no"
+      },
+      "drug_name_match": true,
+      "is_cerebro_verified": false,
+      "include_suggestion": false,
+      "highlighted_fields": {}
+    },
+    {
+      "id": "locale-7fea2e5c82ec",
+      "name": "bayv",
       "generic_name": "",
       "dosage": {
         "dosage_form": "",
